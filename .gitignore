@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.coverage
+.coverage.*
+coverage.json
+htmlcov/
+.pytest_cache/
+
+# Node
+web/node_modules/
+web/dist/
+
+# Local data and secrets
+var/
+.env
+*.joblib
+*.log
+playwright-report/
+test-results/
